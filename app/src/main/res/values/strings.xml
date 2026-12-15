@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">UTEQ Móvil</string>
+    <string name="header_nombre">UTEQ Móvil</string>
+    <string name="header_detalle">Aplicaciones Móviles · 6to A</string>
+    <string name="logo_uteq">Logo de la UTEQ</string>
+
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_productos">Productos</string>
+    <string name="menu_servicios">Servicios UTEQ</string>
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_revistas">Revistas UTEQ</string>
+    <string name="menu_videos">Videos UTEQ</string>
+    <string name="menu_tiktok">TikTok UTEQ</string>
+    <string name="titulo_detalle">Detalle del cliente</string>
+
+    <string name="inicio_titulo">Bienvenido</string>
+    <string name="inicio_texto">Abre el menú lateral con el botón ☰ o deslizando desde el borde izquierdo para cambiar de sección.</string>
+
+    <string name="clientes_texto">Selecciona un cliente y pulsa Ver detalles</string>
+    <string name="ver_detalles">Ver detalles</string>
+    <string name="volver_clientes">Volver a clientes</string>
+    <string name="correo">Correo: %1$s</string>
+    <string name="ciudad">Ciudad: %1$s</string>
+    <string-array name="clientes_nombres">
+        <item>Ana Torres</item>
+        <item>Luis Mendoza</item>
+        <item>Carla Vera</item>
+        <item>Pedro Zambrano</item>
+    </string-array>
+    <string-array name="clientes_correos">
+        <item>ana.torres@example.com</item>
+        <item>luis.mendoza@example.com</item>
+        <item>carla.vera@example.com</item>
+        <item>pedro.zambrano@example.com</item>
+    </string-array>
+    <string-array name="clientes_ciudades">
+        <item>Quevedo</item>
+        <item>Buena Fe</item>
+        <item>Valencia</item>
+        <item>Mocache</item>
+    </string-array>
+
+    <string name="producto_1">Cuaderno\n$2,50</string>
+    <string name="producto_2">Mochila\n$25,00</string>
+    <string name="producto_3">Camiseta\n$12,00</string>
+    <string name="producto_4">Termo\n$9,00</string>
+
+    <string name="noticia_1_titulo">Matrículas</string>
+    <string name="noticia_1_texto">Espacio para publicar fechas y requisitos de matriculación.</string>
+    <string name="noticia_2_titulo">Vida universitaria</string>
+    <string name="noticia_2_texto">Espacio para eventos culturales, deportivos y académicos.</string>
+    <string name="noticia_3_titulo">Investigación</string>
+    <string name="noticia_3_texto">Espacio para convocatorias, proyectos y congresos.</string>
+
+    <string name="revistas_texto">Elige una revista</string>
+    <string name="revista_1">InGenio Journal</string>
+    <string name="revista_1_detalle">Publicación semestral de la UTEQ dedicada a las ciencias de la ingeniería.</string>
+    <string name="revista_2">Ciencia y Tecnología</string>
+    <string name="revista_2_detalle">Publicación científica semestral de la UTEQ, abierta a investigadores del Ecuador y del extranjero.</string>
+
+    <string name="videos_texto">Videos institucionales de la UTEQ</string>
+    <string name="abrir_videos">Buscar en YouTube</string>
+    <string name="tiktok_titulo">La UTEQ en TikTok</string>
+    <string name="tiktok_texto">Videos cortos de la comunidad universitaria</string>
+    <string name="abrir_tiktok">Buscar en TikTok</string>
+    <string name="sin_navegador">No hay una aplicación para abrir el enlace</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <!-- NoActionBar: la barra superior es la MaterialToolbar del layout -->
+    <style name="Theme.NavigationViewUTEQ" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_primario</item>
+        <item name="colorOnPrimary">@color/uteq_sobre_primario</item>
+        <item name="colorSecondaryContainer">@color/uteq_seleccion</item>
+        <item name="colorOnSecondaryContainer">@color/uteq_sobre_seleccion</item>
+    </style>
+</resources>

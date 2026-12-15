@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El id de cada opción es igual al id de su fragment en nav_graph.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_inicio" />
+        <item
+            android:id="@+id/clientesFragment"
+            android:icon="@drawable/ic_clients"
+            android:title="@string/menu_clientes" />
+        <item
+            android:id="@+id/productosFragment"
+            android:icon="@drawable/ic_inventory"
+            android:title="@string/menu_productos" />
+    </group>
+
+    <item android:title="@string/menu_servicios">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/noticiasFragment"
+                    android:icon="@drawable/ic_noticias"
+                    android:title="@string/menu_noticias" />
+                <item
+                    android:id="@+id/revistasFragment"
+                    android:icon="@drawable/ic_revistas"
+                    android:title="@string/menu_revistas" />
+                <item
+                    android:id="@+id/videosFragment"
+                    android:icon="@drawable/ic_youtube"
+                    android:title="@string/menu_videos" />
+                <item
+                    android:id="@+id/tiktokFragment"
+                    android:icon="@drawable/ic_tiktok"
+                    android:title="@string/menu_tiktok" />
+            </group>
+        </menu>
+    </item>
+</menu>

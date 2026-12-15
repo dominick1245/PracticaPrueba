@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.uteq.navigationviewuteq.HomeFragment"
+        android:label="@string/menu_inicio"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/clientesFragment"
+        android:name="com.uteq.navigationviewuteq.ClientesFragment"
+        android:label="@string/menu_clientes"
+        tools:layout="@layout/fragment_clientes">
+        <action
+            android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productosFragment"
+        android:name="com.uteq.navigationviewuteq.ProductosFragment"
+        android:label="@string/menu_productos"
+        tools:layout="@layout/fragment_productos" />
+
+    <fragment
+        android:id="@+id/noticiasFragment"
+        android:name="com.uteq.navigationviewuteq.NoticiasFragment"
+        android:label="@string/menu_noticias"
+        tools:layout="@layout/fragment_noticias" />
+
+    <fragment
+        android:id="@+id/revistasFragment"
+        android:name="com.uteq.navigationviewuteq.RevistasFragment"
+        android:label="@string/menu_revistas"
+        tools:layout="@layout/fragment_revistas" />
+
+    <fragment
+        android:id="@+id/videosFragment"
+        android:name="com.uteq.navigationviewuteq.VideosFragment"
+        android:label="@string/menu_videos"
+        tools:layout="@layout/fragment_videos" />
+
+    <fragment
+        android:id="@+id/tiktokFragment"
+        android:name="com.uteq.navigationviewuteq.TikTokFragment"
+        android:label="@string/menu_tiktok"
+        tools:layout="@layout/fragment_tiktok" />
+
+    <!-- Destino secundario: no está en el menú, muestra la flecha Atrás -->
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="com.uteq.navigationviewuteq.DetalleFragment"
+        android:label="@string/titulo_detalle"
+        tools:layout="@layout/fragment_detalle" />
+
+</navigation>
